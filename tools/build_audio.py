@@ -36,7 +36,7 @@ from pathlib import Path
 
 from gtts import gTTS
 
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src"))
 from cards import AUDIO_DIR, audio_path, french_label, load_kanji, load_themes, spoken_reading  # noqa: E402
 
 PAUSE_S = 0.6

@@ -1,7 +1,7 @@
-# doc/
+# src/doc/
 
-Documentation owned by the agent working on this repo. Humans edit `input/` and
-`ADR/` reviews; the agent keeps this folder current.
+Documentation owned by the agent working on this repo. Humans edit `sources/` and
+`src/ADR/` reviews; the agent keeps this folder current.
 
 - `reports/` One page per session: what was done, decided, and what is next.
   Named `YYYY-MM-DD-<topic>.md`.

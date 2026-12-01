@@ -1,6 +1,6 @@
 """Yes we kanji: ten kanji cards from one lexical field. Click to flip.
 
-Run:  streamlit run app.py
+Run:  streamlit run src/app.py
 Decisions: ADR/0005 (Streamlit), ADR/0006 (st.audio autoplay).
 """
 

@@ -1,4 +1,4 @@
-"""Data helpers shared by app.py and scripts/build_audio.py.
+"""Data helpers shared by app.py and tools/build_audio.py.
 
 Pure Python, no Streamlit import, so scripts and tests can use it.
 """
@@ -8,7 +8,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 KANJI_PATH = DATA / "kanji.json"
 THEMES_PATH = DATA / "themes.json"

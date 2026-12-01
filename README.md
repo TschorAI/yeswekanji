@@ -10,7 +10,7 @@ Status: **prototype, live at https://yeswekanji.streamlit.app/** (Streamlit Comm
 ```bash
 uv venv .venv -p 3.12
 uv pip install -p .venv/bin/python -r requirements.txt
-.venv/bin/streamlit run app.py
+.venv/bin/streamlit run src/app.py
 ```
 
 Then open http://localhost:8501. The app only reads committed files
@@ -22,9 +22,9 @@ Build-time dependencies (gTTS, pykakasi) are in `requirements-dev.txt`.
 
 ```bash
 uv pip install -p .venv/bin/python -r requirements-dev.txt
-.venv/bin/python scripts/build_kanji.py      # downloads KANJIDIC2, writes data/kanji.json
-.venv/bin/python scripts/validate_themes.py  # checks data/themes.json against it
-.venv/bin/python scripts/build_audio.py      # gTTS, writes missing data/audio/u<hex>.mp3
+.venv/bin/python tools/build_kanji.py      # downloads KANJIDIC2, writes data/kanji.json
+.venv/bin/python tools/validate_themes.py  # checks data/themes.json against it
+.venv/bin/python tools/build_audio.py      # gTTS, writes missing data/audio/u<hex>.mp3
 ```
 
 Themes are hand-written in `data/themes.json`. After adding one, run the validator
@@ -40,14 +40,14 @@ Japanese out loud.
 
 | Path | What |
 |---|---|
-| `input/idea.md` | The original brief, verbatim |
-| `ADR/` | Architecture decisions, one file each, with the alternatives rejected |
-| `doc/reports/` | One page per work session |
-| `doc/notes/` | Supporting research the reports and ADRs cite |
-| `app.py`, `cards.py` | Streamlit app and its data helpers |
-| `scripts/` | Data build scripts (KANJIDIC2 extract, theme check, audio) |
+| `sources/idea.md` | The original brief, verbatim |
+| `src/ADR/` | Architecture decisions, one file each, with the alternatives rejected |
+| `src/doc/reports/` | One page per work session |
+| `src/doc/notes/` | Supporting research the reports and ADRs cite |
+| `src/app.py`, `src/cards.py` | Streamlit app and its data helpers |
+| `tools/` | Data build scripts (KANJIDIC2 extract, theme check, audio) |
 | `data/` | Generated `kanji.json`, curated `themes.json`, `audio/` MP3s |
-| `.task.toml` | Config for `gh-task`; tasks live in GitHub Issues and the `yeswekanji` project board |
+| `.task.toml` | Config for `task-planner`; tasks live in GitHub Issues and the `yeswekanji` project board |
 
 ## Stack (decided, see ADR/)
 
